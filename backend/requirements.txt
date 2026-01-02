@@ -1,0 +1,12 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
+requests==2.31.0
+pinecone-client==2.2.4
+transformers==4.35.2
+torch==2.1.1
+accelerate==0.24.1
+sentence-transformers==2.2.2
+earthengine-api==0.1.377
+newsapi-python==0.2.7
+python-dotenv==1.0.0
